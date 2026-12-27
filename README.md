@@ -9,7 +9,7 @@ A Fabric mod for Minecraft Java 26.3. Use `/goldstairs` to receive a special gol
 - Java 25
 
 ## Build
-Run `./gradlew build` (Windows: `gradlew.bat build`). The mod JAR is created in `build/libs/`.
+Run `sh ./gradlew build` (Windows: `gradlew.bat build`). The launcher downloads Gradle 9.9.4 on first use. The mod JAR is created in `build/libs/`.
 
 ## GitHub Actions
 Pushes to `main` and manual workflow dispatch run the Gradle build. The workflow uploads the distributable JAR as the `goldstairs-1.0.0` artifact.
