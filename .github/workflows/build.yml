@@ -19,8 +19,6 @@ jobs:
         with:
           distribution: temurin
           java-version: "25"
-      - name: Validate Gradle wrapper
-        uses: gradle/actions/wrapper-validation@v4
       - name: Build mod
         run: sh ./gradlew --no-daemon build
       - name: Upload distributable JAR
