@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "goldstairs",
+  "version": "${version}",
+  "name": "GoldStairs",
+  "description": "Place a special gold block to create a three-wide birch staircase.",
+  "authors": ["Mihaslinks"],
+  "contact": {
+    "sources": "https://github.com/Mihaslinks/goldstairs-fabric-26.3"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mihaslinks.goldstairs.GoldStairs"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.170.0"
+  }
+}
