@@ -14,7 +14,7 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.StairsBlock;
+import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.Half;
 
@@ -87,8 +87,8 @@ final class StairBuilder {
                     4 + row, column - 1, row);
 
             BlockState stair = Blocks.BIRCH_STAIRS.defaultBlockState()
-                    .setValue(StairsBlock.FACING, task.facing)
-                    .setValue(StairsBlock.HALF, Half.BOTTOM);
+                    .setValue(StairBlock.FACING, task.facing)
+                    .setValue(StairBlock.HALF, Half.BOTTOM);
 
             task.level.setBlock(pos, stair, 3);
             task.level.sendParticles(ParticleTypes.END_ROD,
